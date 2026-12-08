@@ -14,6 +14,11 @@ function curve({ base, peak, at, w = 2.2, peak2 = 0, at2 = 0, w2 = 1.6 }) {
   });
 }
 
+/* `regulars` = how many Pushoff users skate this park on a typical day.
+   The live "checked in now" count is derived from it and the current forecast,
+   so the two numbers always agree. V2: added after reviewers asked where the
+   crowd numbers come from. */
+
 const PARKS = [
   {
     id: 'harbor',
@@ -22,6 +27,7 @@ const PARKS = [
     dist: 1.8,
     hours: 'Open 24h',
     lit: true,
+    regulars: 22,
     styles: ['bowl', 'transition'],
     difficulty: 2,
     features: ['Kidney bowl', 'Quarter pipes', 'Smooth concrete', 'Floodlights', 'Free entry', 'Water fountain'],
@@ -40,6 +46,7 @@ const PARKS = [
     dist: 0.9,
     hours: 'Open 6 AM – 10 PM',
     lit: false,
+    regulars: 28,
     styles: ['street'],
     difficulty: 2,
     features: ['Ledges', 'Stairs (4 & 7)', 'Flat rail', 'Open flat ground', 'Free entry', 'Shade trees'],
@@ -58,6 +65,7 @@ const PARKS = [
     dist: 2.4,
     hours: 'Open 24h',
     lit: false,
+    regulars: 14,
     styles: ['street', 'cruise'],
     difficulty: 1,
     features: ['Open flat ground', 'Manual pads', 'Low ledges', 'Smooth asphalt', 'Free entry', 'Water fountain'],
@@ -76,6 +84,7 @@ const PARKS = [
     dist: 4.1,
     hours: 'Open 24h',
     lit: true,
+    regulars: 16,
     styles: ['bowl', 'transition'],
     difficulty: 3,
     features: ['Deep bowl', 'Vert wall', 'Pool coping', 'Floodlights', 'Free entry'],
@@ -94,6 +103,7 @@ const PARKS = [
     dist: 3.0,
     hours: 'Open 7 AM – 9 PM',
     lit: false,
+    regulars: 19,
     styles: ['transition', 'street'],
     difficulty: 2,
     features: ['Mini ramp', 'Quarter pipes', 'Ledges', 'Flat ground', 'Free entry'],
@@ -112,6 +122,7 @@ const PARKS = [
     dist: 5.6,
     hours: 'Open 24h',
     lit: true,
+    regulars: 25,
     styles: ['street'],
     difficulty: 3,
     features: ['Big stairs (9)', 'Handrails', 'Gap to bank', 'Ledges', 'Floodlights', 'Free entry'],
