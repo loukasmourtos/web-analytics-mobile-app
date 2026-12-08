@@ -1,7 +1,7 @@
 # HW2 Report — Pushoff, Mockup V2
 
 **Course:** AUEB, Department of Informatics
-**Team:** Loukas Mourtos, Pandelis `<surname>` (Team `<number>`)
+**Team:** Loukas Mourtos, Pandelis Bachas , Stathis Sofikitis (Team number 4)
 **App:** Pushoff — finds the skatepark that fits your style and level, and predicts when it will be empty.
 **V1 repo:** `<repo link>`
 **Review round:** `<dates>`
