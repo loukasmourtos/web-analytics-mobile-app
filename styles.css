@@ -208,3 +208,89 @@ p { line-height: 1.4; }
 .how b { display: block; margin-bottom: 2px; }
 .field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
 .field label { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+
+/* ===================================================================
+   V2 additions — changes driven by the HW2 reviews (see REPORT.md)
+   =================================================================== */
+
+/* --- B. Surface what already exists --- */
+
+/* Labelled "Not for me" replaces the bare X one reviewer could never find. */
+.notforme {
+  position: absolute; top: 10px; right: 10px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(255, 255, 255, .95); color: #3b352c;
+  padding: 7px 12px; border-radius: 99px;
+  font-size: 12px; font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .18);
+}
+.notforme .ico { width: 13px; height: 13px; stroke-width: 2.6; }
+
+/* Filter row moved under the heading, labelled, and reporting its result. */
+.filterbar { margin: 14px 0 16px; }
+.filterbar .row { margin-bottom: 9px; }
+.filterlabel { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.countpill { font-size: 12px; font-weight: 700; color: var(--muted); background: #EAE4D5; padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
+
+/* --- A. Make the prediction credible --- */
+
+.live { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700; color: var(--quiet); margin-top: 3px; white-space: nowrap; }
+.live .ico { width: 14px; height: 14px; }
+
+.checkin .ci-btns { display: flex; gap: 8px; }
+.ci { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 6px; border-radius: 14px; border: 1.5px solid var(--line); font-size: 13px; font-weight: 700; background: #fff; }
+.ci i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
+.ci.quiet { --c: var(--quiet); } .ci.mod { --c: var(--mod); } .ci.busy { --c: var(--busy); }
+.ci:active { background: #F6F2E8; }
+.checkin .done { display: flex; gap: 8px; align-items: flex-start; background: rgba(46, 158, 91, .12); color: #1f7a45; padding: 11px 13px; border-radius: 12px; font-size: 13px; font-weight: 600; line-height: 1.35; }
+.checkin .done .ico { flex: none; margin-top: 2px; stroke-width: 3; }
+
+.livedot { position: absolute; top: -7px; left: 50%; transform: translateX(-50%); width: 7px; height: 7px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2px #fff; }
+
+/* Expandable explanations for both models. */
+.infotoggle { display: flex; align-items: center; gap: 7px; width: 100%; margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: #F4F0E6; font-size: 13px; font-weight: 700; color: #3b352c; }
+.infotoggle .ico:last-child { margin-left: auto; }
+.infobox { margin-top: 10px; background: #F4F0E6; border-radius: 12px; padding: 13px 15px; font-size: 13px; line-height: 1.45; }
+.infobox b { display: block; margin-bottom: 7px; }
+.infobox ul { margin: 0 0 4px 16px; }
+.infobox li { margin-bottom: 4px; }
+
+/* --- E. Honest recommender --- */
+
+.chip.warn { background: rgba(216, 64, 47, .1); border-color: transparent; color: #a8301f; }
+.chip.warn .ico { width: 13px; height: 13px; stroke-width: 2.6; }
+.why.bad { margin-top: 8px; }
+.why.bad .ico { color: var(--busy); }
+
+.breakdown { margin-top: 10px; background: #F4F0E6; border-radius: 12px; padding: 13px 15px; }
+.brow { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.brow > span { width: 118px; flex: none; }
+.btrack { flex: 1; height: 7px; border-radius: 4px; background: #E0D8C6; overflow: hidden; }
+.btrack b { display: block; height: 100%; background: var(--ink); border-radius: 4px; }
+.brow em { font-style: normal; font-weight: 800; width: 34px; text-align: right; flex: none; }
+.brow.total { border-top: 1px solid #E0D8C6; padding-top: 9px; margin-bottom: 0; font-weight: 800; }
+
+/* --- C. Map search + category filter --- */
+
+.search { padding: 8px 10px 8px 14px; }
+.searchinput { flex: 1; min-width: 0; border: 0; outline: none; background: transparent; font: inherit; font-weight: 600; color: var(--ink); padding: 5px 0; }
+.searchinput::placeholder { color: var(--muted); font-weight: 600; }
+.maphint { align-self: flex-start; font-size: 11px; font-weight: 700; background: rgba(255, 255, 255, .92); color: var(--muted); padding: 4px 10px; border-radius: 99px; box-shadow: 0 2px 6px rgba(0, 0, 0, .1); }
+.linkbtn { color: var(--accent); font-weight: 800; text-decoration: underline; }
+
+/* --- D. Planner --- */
+
+.dayrow { margin: 12px -16px 4px; padding: 0 16px; }
+.privacy { display: flex; gap: 8px; align-items: flex-start; background: #EFE9DB; border-radius: 12px; padding: 11px 13px; font-size: 13px; line-height: 1.4; }
+.privacy .ico { flex: none; margin-top: 2px; color: var(--quiet); stroke-width: 3; }
+.private { display: flex; align-items: center; gap: 6px; }
+.private .ico { color: var(--quiet); stroke-width: 3; }
+.soon { font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; background: var(--ink); color: #fff; padding: 2px 5px; border-radius: 6px; margin-left: 4px; }
+
+/* Scrim so scrolling content stays legible behind the status bar. */
+#app::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 46px;
+  background: linear-gradient(var(--bg) 58%, rgba(245, 241, 232, 0));
+  z-index: 55; pointer-events: none;
+}
+.toast.top { top: 58px; bottom: auto; }
